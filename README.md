@@ -20,6 +20,13 @@ python3 -m http.server 4173
 - 分享卡、`canonical`、Open Graph / Twitter Card、`robots.txt` 与 `sitemap.xml` 已按公网地址配置。
 - 更新：本地修改后提交并 push 到 `main`，GitHub Pages 会自动重新发布。
 
+## 简历二维码
+
+- 默认白底 PNG：`exports/qr/duoting-portfolio-qr.png`
+- 矢量 SVG：`exports/qr/duoting-portfolio-qr.svg`
+- 透明底 / 暖纸底：`exports/qr/duoting-portfolio-qr-transparent.png` / `duoting-portfolio-qr-paper.png`
+- 编码内容就是公网地址，采用 H 级纠错；使用说明与解码验证记录见 `exports/qr/README.md`。
+
 ## 当前框架
 
 导航按你的要求暂时只保留 4 个区块：
